@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-034714-8B65-ShortestObstructionForThreeStacksInSeries",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Determine the exact length $m$ of the shortest permutation that cannot be sorted by three stacks in series. Give a permutation of length $m$ that cannot be sorted by this machine and prove that for each $n<m$, every permutation of length $n$ can be sorted.\n\nIn the composition formulation, write $\\mathcal C_n=\\operatorname{Av}_n(231)$ for the set of permutations of length $n$ that avoid the pattern $231$. The two conditions on the answer are\n$$\n\\begin{aligned}\n&\\exists\\,\\pi\\in S_m\\quad \\pi\\notin\\mathcal C_m\\circ\\mathcal C_m\\circ\\mathcal C_m,\\\\\n&\\forall\\,n<m,\\quad S_n=\\mathcal C_n\\circ\\mathcal C_n\\circ\\mathcal C_n.\n\\end{aligned}\n$$\nThe bounds reported in Vatter's version are $14\\le m\\le 38$.",
+          "title": "Length of the shortest permutation unsortable by three stacks in series",
+          "value": "The exact threshold identifies the first length at which some permutation cannot be sorted by three serial stacks."
+        },
+        "zh": {
+          "statement": "求三个串联栈无法排序的最短置换的确切长度 $m$。给出一个长度为 $m$ 且无法用该机器排序的置换，并证明对每个 $n<m$，所有长度为 $n$ 的置换都可以排序。\n\n用置换复合来表述，记 $\\mathcal C_n=\\operatorname{Av}_n(231)$ 为避免模式 $231$ 的长度为 $n$ 的置换集合。答案须满足以下两个条件。\n$$\n\\begin{aligned}\n&\\exists\\,\\pi\\in S_m\\quad \\pi\\notin\\mathcal C_m\\circ\\mathcal C_m\\circ\\mathcal C_m,\\\\\n&\\forall\\,n<m,\\quad S_n=\\mathcal C_n\\circ\\mathcal C_n\\circ\\mathcal C_n.\n\\end{aligned}\n$$\nVatter 第二版给出的界为 $14\\le m\\le 38$。",
+          "title": "三个串联栈无法排序的最短置换长度",
+          "value": "这个长度标明从何处开始出现三个串联栈无法排序的置换。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Waton"
+        ],
+        "locator": "Vatter, An Assortment of Problems in Permutation Patterns, arXiv version two, page twenty-two, Question Five point Four.",
+        "path": "README.md",
+        "prior_credit": "Vatter attributes the question to Waton and cites the conference report by Elder and Vatter. Atkinson’s 1992 report proves that the requested length is at least fourteen and at most thirty-eight. Murphy’s construction and refinement give obstructions at lengths forty-three and thirty-nine. Tarjan reports an obstruction of length forty-one without displaying the permutation, according to Vatter.",
+        "revision": "dd38d0feda95c500ac4730cb9139ebe3a1d7999b",
+        "sha256": "5c99611c11e150e4772050ebfa352a70206f147d7abc66b75a6c758701ad0ab1"
+      },
+      "state": "preparing",
+      "target_digest": "4ebe67103be0dbc50db664ea709c6ad052359cfacf626c8c00d6b5a812858ec4"
+    }
+  }
 }
